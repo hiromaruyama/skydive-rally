@@ -4,6 +4,8 @@ Skydive Rally is a free 3D driving game that runs in your web browser. The vehic
 
 **[Play it here](https://hiromaruyama.github.io/skydive-rally/)**　
 
+**[Video](https://drive.google.com/file/d/1z9Em9hts7omQzxOgIng3bGnY5utb8dT3/view?usp=sharing)**
+
 ## Courses
 
 - **Mountains and underwater:** cliff roads, a dive into the lake, and a flooded tunnel to a city on the sea floor
