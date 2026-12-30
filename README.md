@@ -2,7 +2,7 @@
 
 Skydive Rally is a free 3D driving game that runs in your web browser. The vehicle can drive on land, fly when it leaves the ground, and dive when it hits water. (Drive, Fly, Dive)
 
-**[Play it here](https://hiromaruyama.github.io/skydive-rally/)**　 **Caution**: Only works with computer
+**[Play it here](https://hiromaruyama.github.io/skydive-rally/)**　 (**Caution**: Only works with computer)
 
 **[Video](https://drive.google.com/file/d/1z9Em9hts7omQzxOgIng3bGnY5utb8dT3/view?usp=sharing)**
 
