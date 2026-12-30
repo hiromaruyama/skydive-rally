@@ -11,6 +11,7 @@ Skydive Rally is a free 3D driving game that runs in your web browser. The vehic
 - **Mountains and underwater:** cliff roads, a dive into the lake, and a flooded tunnel to a city on the sea floor
 - **City:** rain, wet streets, lit windows and traffic
 - **Space:** a station, a planet, and gravity that changes from place to place
+- **Underwater**: beach, under the sea, sea creatures. 
 
 ## Controls
 
